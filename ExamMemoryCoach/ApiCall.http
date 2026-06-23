@@ -1,0 +1,36 @@
+﻿### Create a card
+POST https://e22gvdj10i.execute-api.eu-west-1.amazonaws.com/cards
+Content-Type: application/json
+
+{
+  "front": "What is AWS Lambda?",
+  "back": "Serverless compute service"
+}
+
+### Get cards
+GET https://e22gvdj10i.execute-api.eu-west-1.amazonaws.com/cards
+
+### Get card
+GET https://e22gvdj10i.execute-api.eu-west-1.amazonaws.com/cards/1
+
+### Update card
+PATCH https://e22gvdj10i.execute-api.eu-west-1.amazonaws.com/cards/1
+Content-Type: application/json
+
+{
+  "front": "What is AWS Lambda?",
+  "back": "Serverless compute service"
+}
+
+### DELETE card
+DELETE https://e22gvdj10i.execute-api.eu-west-1.amazonaws.com/cards/1
+
+
+### Create review session
+POST https://e22gvdj10i.execute-api.eu-west-1.amazonaws.com/review-sessions
+Content-Type: application/json
+
+{
+  "front": "What is AWS Lambda?",
+  "back": "Serverless compute service"
+}
